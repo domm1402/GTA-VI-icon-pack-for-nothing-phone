@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+ <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="whatup"/>
+ <item component="ComponentInfo{com.ubercab/com.ubercab.UberActivity}" drawable="rydeme"/>
+ <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity}" drawable="snapmatic"/>
+ <item component="ComponentInfo{uk.co.mondo/uk.co.mondo.MainActivity}" drawable="buckme"/>
+ <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="gallery"/>
+ <item component="ComponentInfo{com.google.android.apps.magazines/com.google.android.apps.magazines.MainActivity}" drawable="reddit"/>
+ <item component="ComponentInfo{com.discord/com.discord.main.MainActivity}" drawable="waink"/>
+ <item component="ComponentInfo{com.nothing.camera/com.nothing.camera.CameraActivity}" drawable="camera"/>
+ <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="phone"/>
+</resources>
