@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:allowBackup="false" android:label="GTA VI Icons" android:icon="@drawable/snapmatic" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true" android:label="GTA VI Icons">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <meta-data android:name="com.novalauncher.THEME" android:resource="@xml/appfilter"/>
+            <meta-data android:name="com.teslacoilsw.launcher.THEME" android:resource="@xml/appfilter"/>
+            <meta-data android:name="com.anddoes.launcher.THEME" android:resource="@xml/appfilter"/>
+        </activity>
+    </application>
+</manifest>
